@@ -27,9 +27,3 @@ A lightweight app that displays motivational or inspirational quotes.
 - ▶️ **Watch Demo:** [Quotes App Video](https://www.youtube.com/watch?v=taI0ro2OJQY)
 
 ---
-
-### 🧾 Baki Potro
-A local-use app focused on tracking dues or remaining balances (বাকি পত্র).
-- ▶️ **Watch Demo:** [Baki Potro Video](https://www.youtube.com/watch?v=QwStFBhP-BI)
-
----
